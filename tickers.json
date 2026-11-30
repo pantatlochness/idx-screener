@@ -35,13 +35,8 @@
 "Banks"
 ],
 [
-"BDMN",
-"BDMN",
-"Banks"
-],
-[
-"BNGA",
-"BNGA",
+"BFIN",
+"BFIN",
 "Banks"
 ],
 [
@@ -50,13 +45,18 @@
 "Banks"
 ],
 [
-"BFIN",
-"BFIN",
+"PNLF",
+"PNLF",
 "Banks"
 ],
 [
-"PNLF",
-"PNLF",
+"BDMN",
+"BDMN",
+"Banks"
+],
+[
+"BNGA",
+"BNGA",
 "Banks"
 ],
 [
@@ -67,6 +67,11 @@
 [
 "NISP",
 "NISP",
+"Banks"
+],
+[
+"BBHI",
+"BBHI",
 "Banks"
 ],
 [
@@ -100,18 +105,13 @@
 "Banks"
 ],
 [
-"BBHI",
-"BBHI",
-"Banks"
+"BRPT",
+"Barito Pacific",
+"BasicMaterials"
 ],
 [
 "TPIA",
 "Chandra Asri Pacific",
-"BasicMaterials"
-],
-[
-"BRPT",
-"Barito Pacific",
 "BasicMaterials"
 ],
 [
@@ -135,23 +135,18 @@
 "BasicMaterials"
 ],
 [
-"SRSN",
-"SRSN",
-"BasicMaterials"
-],
-[
 "MARK",
 "MARK",
 "BasicMaterials"
 ],
 [
-"ISSP",
-"ISSP",
+"SRSN",
+"SRSN",
 "BasicMaterials"
 ],
 [
-"ARNA",
-"ARNA",
+"ISSP",
+"ISSP",
 "BasicMaterials"
 ],
 [
@@ -162,6 +157,11 @@
 [
 "TOTL",
 "TOTL",
+"Construction"
+],
+[
+"DGIK",
+"DGIK",
 "Construction"
 ],
 [
@@ -170,23 +170,23 @@
 "Consumer"
 ],
 [
-"ICBP",
-"Indofood CBP",
-"Consumer"
-],
-[
-"CPIN",
-"Charoen Pokphand",
-"Consumer"
-],
-[
 "JPFA",
 "Japfa Comfeed",
 "Consumer"
 ],
 [
+"ICBP",
+"Indofood CBP",
+"Consumer"
+],
+[
 "INDF",
 "Indofood Sukses",
+"Consumer"
+],
+[
+"CPIN",
+"Charoen Pokphand",
 "Consumer"
 ],
 [
@@ -215,18 +215,13 @@
 "Consumer"
 ],
 [
-"LSIP",
-"LSIP",
-"Consumer"
-],
-[
 "MYOR",
 "Mayora Indah",
 "Consumer"
 ],
 [
-"SIDO",
-"Sido Muncul",
+"LSIP",
+"LSIP",
 "Consumer"
 ],
 [
@@ -235,8 +230,13 @@
 "Consumer"
 ],
 [
-"SSMS",
-"SSMS",
+"SIDO",
+"Sido Muncul",
+"Consumer"
+],
+[
+"SIMP",
+"SIMP",
 "Consumer"
 ],
 [
@@ -250,13 +250,13 @@
 "Consumer"
 ],
 [
-"SIMP",
-"SIMP",
+"BWPT",
+"BWPT",
 "Consumer"
 ],
 [
-"BWPT",
-"BWPT",
+"SSMS",
+"SSMS",
 "Consumer"
 ],
 [
@@ -295,18 +295,8 @@
 "Energy"
 ],
 [
-"PTBA",
-"Bukit Asam",
-"Energy"
-],
-[
-"ADRO",
-"Adaro Energy",
-"Energy"
-],
-[
-"PGAS",
-"Perusahaan Gas Negara",
+"BREN",
+"Barito Renewables",
 "Energy"
 ],
 [
@@ -315,18 +305,23 @@
 "Energy"
 ],
 [
+"ADRO",
+"Adaro Energy",
+"Energy"
+],
+[
+"PTBA",
+"Bukit Asam",
+"Energy"
+],
+[
 "MEDC",
 "Medco Energi",
 "Energy"
 ],
 [
-"BREN",
-"Barito Renewables",
-"Energy"
-],
-[
-"ITMG",
-"Indo Tambangraya",
+"PGAS",
+"Perusahaan Gas Negara",
 "Energy"
 ],
 [
@@ -340,6 +335,11 @@
 "Energy"
 ],
 [
+"ITMG",
+"Indo Tambangraya",
+"Energy"
+],
+[
 "AKRA",
 "AKR Corporindo",
 "Energy"
@@ -350,13 +350,13 @@
 "Energy"
 ],
 [
-"ELSA",
-"Elnusa",
+"PGEO",
+"Pertamina Geothermal",
 "Energy"
 ],
 [
-"PGEO",
-"Pertamina Geothermal",
+"ELSA",
+"Elnusa",
 "Energy"
 ],
 [
@@ -365,13 +365,13 @@
 "Energy"
 ],
 [
-"RMKE",
-"RMKE",
+"BYAN",
+"BYAN",
 "Energy"
 ],
 [
-"BYAN",
-"BYAN",
+"RMKE",
+"RMKE",
 "Energy"
 ],
 [
@@ -415,13 +415,13 @@
 "Healthcare"
 ],
 [
-"PYFA",
-"PYFA",
+"TSPC",
+"TSPC",
 "Healthcare"
 ],
 [
-"TSPC",
-"TSPC",
+"PYFA",
+"PYFA",
 "Healthcare"
 ],
 [
@@ -455,13 +455,18 @@
 "Industrials"
 ],
 [
+"MDIA",
+"MDIA",
+"Media"
+],
+[
 "SCMA",
 "Surya Citra Media",
 "Media"
 ],
 [
-"MDIA",
-"MDIA",
+"MSIN",
+"MSIN",
 "Media"
 ],
 [
@@ -470,11 +475,6 @@
 "Media"
 ],
 [
-"MSIN",
-"MSIN",
-"Media"
-],
-[
 "BMTR",
 "BMTR",
 "Media"
@@ -488,15 +488,15 @@
 "VIVA",
 "VIVA",
 "Media"
-],
-[
-"ANTM",
-"Aneka Tambang",
-"Metals"
 ],
 [
 "BRMS",
 "Bumi Resources Minerals",
+"Metals"
+],
+[
+"ANTM",
+"Aneka Tambang",
 "Metals"
 ],
 [
@@ -525,13 +525,13 @@
 "Metals"
 ],
 [
-"NCKL",
-"Trimegah Bangun Persada",
+"PSAB",
+"J Resources",
 "Metals"
 ],
 [
-"PSAB",
-"J Resources",
+"NCKL",
+"Trimegah Bangun Persada",
 "Metals"
 ],
 [
@@ -565,13 +565,13 @@
 "Property"
 ],
 [
-"KIJA",
-"KIJA",
+"PWON",
+"Pakuwon Jati",
 "Property"
 ],
 [
-"PWON",
-"Pakuwon Jati",
+"KIJA",
+"KIJA",
 "Property"
 ],
 [
@@ -605,11 +605,6 @@
 "Property"
 ],
 [
-"APLN",
-"APLN",
-"Property"
-],
-[
 "INKP",
 "Indah Kiat Pulp",
 "PulpPaper"
@@ -640,13 +635,13 @@
 "Retail"
 ],
 [
-"LPPF",
-"LPPF",
+"MIDI",
+"MIDI",
 "Retail"
 ],
 [
-"MIDI",
-"MIDI",
+"LPPF",
+"LPPF",
 "Retail"
 ],
 [
@@ -715,23 +710,23 @@
 "Telco"
 ],
 [
-"SMDR",
-"SMDR",
-"Transport"
-],
-[
 "ASSA",
 "Adi Sarana Armada",
 "Transport"
 ],
 [
-"TMAS",
-"TMAS",
+"SMDR",
+"SMDR",
 "Transport"
 ],
 [
 "BIRD",
 "BIRD",
+"Transport"
+],
+[
+"IPCC",
+"IPCC",
 "Transport"
 ]
 ]
