@@ -65,13 +65,13 @@
 "Banks"
 ],
 [
-"NISP",
-"NISP",
+"BBHI",
+"BBHI",
 "Banks"
 ],
 [
-"BBHI",
-"BBHI",
+"NISP",
+"NISP",
 "Banks"
 ],
 [
@@ -80,13 +80,13 @@
 "Banks"
 ],
 [
-"BJTM",
-"BJTM",
+"TUGU",
+"TUGU",
 "Banks"
 ],
 [
-"TUGU",
-"TUGU",
+"BJTM",
+"BJTM",
 "Banks"
 ],
 [
@@ -102,6 +102,11 @@
 [
 "BBKP",
 "BBKP",
+"Banks"
+],
+[
+"CFIN",
+"CFIN",
 "Banks"
 ],
 [
@@ -135,18 +140,23 @@
 "BasicMaterials"
 ],
 [
-"MARK",
-"MARK",
-"BasicMaterials"
-],
-[
 "SRSN",
 "SRSN",
 "BasicMaterials"
 ],
 [
-"ISSP",
-"ISSP",
+"MARK",
+"MARK",
+"BasicMaterials"
+],
+[
+"KRAS",
+"KRAS",
+"BasicMaterials"
+],
+[
+"FPNI",
+"FPNI",
 "BasicMaterials"
 ],
 [
@@ -165,8 +175,8 @@
 "Construction"
 ],
 [
-"AMRT",
-"Sumber Alfaria",
+"INDF",
+"Indofood Sukses",
 "Consumer"
 ],
 [
@@ -175,18 +185,18 @@
 "Consumer"
 ],
 [
-"ICBP",
-"Indofood CBP",
-"Consumer"
-],
-[
-"INDF",
-"Indofood Sukses",
+"AMRT",
+"Sumber Alfaria",
 "Consumer"
 ],
 [
 "CPIN",
 "Charoen Pokphand",
+"Consumer"
+],
+[
+"ICBP",
+"Indofood CBP",
 "Consumer"
 ],
 [
@@ -200,11 +210,6 @@
 "Consumer"
 ],
 [
-"ULTJ",
-"Ultrajaya",
-"Consumer"
-],
-[
 "GGRM",
 "Gudang Garam",
 "Consumer"
@@ -215,18 +220,33 @@
 "Consumer"
 ],
 [
-"MYOR",
-"Mayora Indah",
-"Consumer"
-],
-[
-"LSIP",
-"LSIP",
+"ULTJ",
+"Ultrajaya",
 "Consumer"
 ],
 [
 "CMRY",
 "Cisarua Mountain Dairy",
+"Consumer"
+],
+[
+"LSIP",
+"LSIP",
+"Consumer"
+],
+[
+"MYOR",
+"Mayora Indah",
+"Consumer"
+],
+[
+"HMSP",
+"HM Sampoerna",
+"Consumer"
+],
+[
+"BWPT",
+"BWPT",
 "Consumer"
 ],
 [
@@ -240,23 +260,13 @@
 "Consumer"
 ],
 [
-"HMSP",
-"HM Sampoerna",
+"SSMS",
+"SSMS",
 "Consumer"
 ],
 [
 "CLEO",
 "CLEO",
-"Consumer"
-],
-[
-"BWPT",
-"BWPT",
-"Consumer"
-],
-[
-"SSMS",
-"SSMS",
 "Consumer"
 ],
 [
@@ -270,8 +280,8 @@
 "Consumer"
 ],
 [
-"ADES",
-"ADES",
+"MLBI",
+"MLBI",
 "Consumer"
 ],
 [
@@ -295,13 +305,13 @@
 "Energy"
 ],
 [
-"BREN",
-"Barito Renewables",
+"RAJA",
+"Rukun Raharja",
 "Energy"
 ],
 [
-"RAJA",
-"Rukun Raharja",
+"BREN",
+"Barito Renewables",
 "Energy"
 ],
 [
@@ -310,13 +320,13 @@
 "Energy"
 ],
 [
-"PTBA",
-"Bukit Asam",
+"MEDC",
+"Medco Energi",
 "Energy"
 ],
 [
-"MEDC",
-"Medco Energi",
+"PTBA",
+"Bukit Asam",
 "Energy"
 ],
 [
@@ -325,13 +335,13 @@
 "Energy"
 ],
 [
-"ADMR",
-"Adaro Minerals",
+"INDY",
+"Indika Energy",
 "Energy"
 ],
 [
-"INDY",
-"Indika Energy",
+"ADMR",
+"Adaro Minerals",
 "Energy"
 ],
 [
@@ -355,6 +365,11 @@
 "Energy"
 ],
 [
+"BYAN",
+"BYAN",
+"Energy"
+],
+[
 "ELSA",
 "Elnusa",
 "Energy"
@@ -365,11 +380,6 @@
 "Energy"
 ],
 [
-"BYAN",
-"BYAN",
-"Energy"
-],
-[
 "RMKE",
 "RMKE",
 "Energy"
@@ -377,6 +387,11 @@
 [
 "BSSR",
 "BSSR",
+"Energy"
+],
+[
+"DOID",
+"DOID",
 "Energy"
 ],
 [
@@ -435,13 +450,13 @@
 "Industrials"
 ],
 [
-"SMSM",
-"SMSM",
+"AUTO",
+"AUTO",
 "Industrials"
 ],
 [
-"AUTO",
-"AUTO",
+"SMSM",
+"SMSM",
 "Industrials"
 ],
 [
@@ -475,13 +490,13 @@
 "Media"
 ],
 [
-"BMTR",
-"BMTR",
+"FILM",
+"FILM",
 "Media"
 ],
 [
-"FILM",
-"FILM",
+"BMTR",
+"BMTR",
 "Media"
 ],
 [
@@ -525,13 +540,13 @@
 "Metals"
 ],
 [
-"PSAB",
-"J Resources",
+"NCKL",
+"Trimegah Bangun Persada",
 "Metals"
 ],
 [
-"NCKL",
-"Trimegah Bangun Persada",
+"PSAB",
+"J Resources",
 "Metals"
 ],
 [
@@ -555,13 +570,8 @@
 "Other"
 ],
 [
-"DMAS",
-"DMAS",
-"Property"
-],
-[
-"PANI",
-"Pantai Indah Kapuk Dua",
+"CTRA",
+"Ciputra Development",
 "Property"
 ],
 [
@@ -570,23 +580,28 @@
 "Property"
 ],
 [
+"PANI",
+"Pantai Indah Kapuk Dua",
+"Property"
+],
+[
 "KIJA",
 "KIJA",
 "Property"
 ],
 [
-"CTRA",
-"Ciputra Development",
-"Property"
-],
-[
-"SMRA",
-"Summarecon Agung",
+"DMAS",
+"DMAS",
 "Property"
 ],
 [
 "BSDE",
 "Bumi Serpong Damai",
+"Property"
+],
+[
+"SMRA",
+"Summarecon Agung",
 "Property"
 ],
 [
@@ -625,13 +640,13 @@
 "Retail"
 ],
 [
-"ACES",
-"Aspirasi Hidup Indonesia",
+"MAPI",
+"Mitra Adiperkasa",
 "Retail"
 ],
 [
-"MAPI",
-"Mitra Adiperkasa",
+"ACES",
+"Aspirasi Hidup Indonesia",
 "Retail"
 ],
 [
@@ -670,11 +685,6 @@
 "Tech"
 ],
 [
-"WIRG",
-"WIRG",
-"Tech"
-],
-[
 "MSTI",
 "MSTI",
 "Tech"
@@ -700,13 +710,13 @@
 "Telco"
 ],
 [
-"TOWR",
-"Sarana Menara",
+"MTEL",
+"Dayamitra Telekomunikasi",
 "Telco"
 ],
 [
-"MTEL",
-"Dayamitra Telekomunikasi",
+"TOWR",
+"Sarana Menara",
 "Telco"
 ],
 [
@@ -717,16 +727,6 @@
 [
 "SMDR",
 "SMDR",
-"Transport"
-],
-[
-"BIRD",
-"BIRD",
-"Transport"
-],
-[
-"IPCC",
-"IPCC",
 "Transport"
 ]
 ]
