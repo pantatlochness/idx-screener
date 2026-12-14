@@ -45,13 +45,13 @@
 "Banks"
 ],
 [
-"PNLF",
-"PNLF",
+"BDMN",
+"BDMN",
 "Banks"
 ],
 [
-"BDMN",
-"BDMN",
+"PNLF",
+"PNLF",
 "Banks"
 ],
 [
@@ -75,18 +75,23 @@
 "Banks"
 ],
 [
+"CFIN",
+"CFIN",
+"Banks"
+],
+[
 "ADMF",
 "ADMF",
 "Banks"
 ],
 [
-"TUGU",
-"TUGU",
+"BJTM",
+"BJTM",
 "Banks"
 ],
 [
-"BJTM",
-"BJTM",
+"TUGU",
+"TUGU",
 "Banks"
 ],
 [
@@ -102,11 +107,6 @@
 [
 "BBKP",
 "BBKP",
-"Banks"
-],
-[
-"CFIN",
-"CFIN",
 "Banks"
 ],
 [
@@ -140,13 +140,13 @@
 "BasicMaterials"
 ],
 [
-"SRSN",
-"SRSN",
+"MARK",
+"MARK",
 "BasicMaterials"
 ],
 [
-"MARK",
-"MARK",
+"SRSN",
+"SRSN",
 "BasicMaterials"
 ],
 [
@@ -195,18 +195,13 @@
 "Consumer"
 ],
 [
-"ICBP",
-"Indofood CBP",
-"Consumer"
-],
-[
 "UNVR",
 "Unilever Indonesia",
 "Consumer"
 ],
 [
-"AALI",
-"AALI",
+"ICBP",
+"Indofood CBP",
 "Consumer"
 ],
 [
@@ -215,13 +210,13 @@
 "Consumer"
 ],
 [
-"TAPG",
-"TAPG",
+"AALI",
+"AALI",
 "Consumer"
 ],
 [
-"ULTJ",
-"Ultrajaya",
+"TAPG",
+"TAPG",
 "Consumer"
 ],
 [
@@ -230,8 +225,8 @@
 "Consumer"
 ],
 [
-"LSIP",
-"LSIP",
+"HMSP",
+"HM Sampoerna",
 "Consumer"
 ],
 [
@@ -240,8 +235,13 @@
 "Consumer"
 ],
 [
-"HMSP",
-"HM Sampoerna",
+"LSIP",
+"LSIP",
+"Consumer"
+],
+[
+"ULTJ",
+"Ultrajaya",
 "Consumer"
 ],
 [
@@ -255,13 +255,18 @@
 "Consumer"
 ],
 [
+"SSMS",
+"SSMS",
+"Consumer"
+],
+[
 "SIMP",
 "SIMP",
 "Consumer"
 ],
 [
-"SSMS",
-"SSMS",
+"WIIM",
+"WIIM",
 "Consumer"
 ],
 [
@@ -272,11 +277,6 @@
 [
 "DSNG",
 "DSNG",
-"Consumer"
-],
-[
-"WIIM",
-"WIIM",
 "Consumer"
 ],
 [
@@ -295,21 +295,6 @@
 "Energy"
 ],
 [
-"PTRO",
-"Petrosea",
-"Energy"
-],
-[
-"CUAN",
-"Petrindo Jaya Kreasi",
-"Energy"
-],
-[
-"RAJA",
-"Rukun Raharja",
-"Energy"
-],
-[
 "BREN",
 "Barito Renewables",
 "Energy"
@@ -320,8 +305,23 @@
 "Energy"
 ],
 [
+"CUAN",
+"Petrindo Jaya Kreasi",
+"Energy"
+],
+[
+"PTRO",
+"Petrosea",
+"Energy"
+],
+[
 "MEDC",
 "Medco Energi",
+"Energy"
+],
+[
+"RAJA",
+"Rukun Raharja",
 "Energy"
 ],
 [
@@ -335,18 +335,13 @@
 "Energy"
 ],
 [
-"INDY",
-"Indika Energy",
-"Energy"
-],
-[
 "ADMR",
 "Adaro Minerals",
 "Energy"
 ],
 [
-"ITMG",
-"Indo Tambangraya",
+"INDY",
+"Indika Energy",
 "Energy"
 ],
 [
@@ -355,8 +350,23 @@
 "Energy"
 ],
 [
+"ITMG",
+"Indo Tambangraya",
+"Energy"
+],
+[
 "TOBA",
 "TOBA",
+"Energy"
+],
+[
+"DOID",
+"DOID",
+"Energy"
+],
+[
+"BYAN",
+"BYAN",
 "Energy"
 ],
 [
@@ -365,13 +375,13 @@
 "Energy"
 ],
 [
-"BYAN",
-"BYAN",
+"ELSA",
+"Elnusa",
 "Energy"
 ],
 [
-"ELSA",
-"Elnusa",
+"BSSR",
+"BSSR",
 "Energy"
 ],
 [
@@ -385,23 +395,8 @@
 "Energy"
 ],
 [
-"BSSR",
-"BSSR",
-"Energy"
-],
-[
-"DOID",
-"DOID",
-"Energy"
-],
-[
 "ABMM",
 "ABMM",
-"Energy"
-],
-[
-"ARII",
-"ARII",
 "Energy"
 ],
 [
@@ -410,23 +405,18 @@
 "Healthcare"
 ],
 [
-"MIKA",
-"Mitra Keluarga",
-"Healthcare"
-],
-[
 "HEAL",
 "Medikaloka Hermina",
 "Healthcare"
 ],
 [
-"SILO",
-"SILO",
+"MIKA",
+"Mitra Keluarga",
 "Healthcare"
 ],
 [
-"PRDA",
-"PRDA",
+"SILO",
+"SILO",
 "Healthcare"
 ],
 [
@@ -462,11 +452,6 @@
 [
 "GJTL",
 "GJTL",
-"Industrials"
-],
-[
-"DRMA",
-"DRMA",
 "Industrials"
 ],
 [
@@ -540,13 +525,13 @@
 "Metals"
 ],
 [
-"NCKL",
-"Trimegah Bangun Persada",
+"PSAB",
+"J Resources",
 "Metals"
 ],
 [
-"PSAB",
-"J Resources",
+"NCKL",
+"Trimegah Bangun Persada",
 "Metals"
 ],
 [
@@ -575,13 +560,13 @@
 "Property"
 ],
 [
-"PWON",
-"Pakuwon Jati",
+"PANI",
+"Pantai Indah Kapuk Dua",
 "Property"
 ],
 [
-"PANI",
-"Pantai Indah Kapuk Dua",
+"PWON",
+"Pakuwon Jati",
 "Property"
 ],
 [
@@ -640,16 +625,16 @@
 "Retail"
 ],
 [
-"MAPI",
-"Mitra Adiperkasa",
-"Retail"
-],
-[
 "ACES",
 "Aspirasi Hidup Indonesia",
 "Retail"
 ],
 [
+"MAPI",
+"Mitra Adiperkasa",
+"Retail"
+],
+[
 "MIDI",
 "MIDI",
 "Retail"
@@ -657,11 +642,6 @@
 [
 "LPPF",
 "LPPF",
-"Retail"
-],
-[
-"MPPA",
-"MPPA",
 "Retail"
 ],
 [
