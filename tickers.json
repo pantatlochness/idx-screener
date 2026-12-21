@@ -30,8 +30,8 @@
 "Banks"
 ],
 [
-"BBYB",
-"BBYB",
+"BNGA",
+"BNGA",
 "Banks"
 ],
 [
@@ -50,13 +50,8 @@
 "Banks"
 ],
 [
-"PNLF",
-"PNLF",
-"Banks"
-],
-[
-"BNGA",
-"BNGA",
+"BBYB",
+"BBYB",
 "Banks"
 ],
 [
@@ -70,18 +65,18 @@
 "Banks"
 ],
 [
-"NISP",
-"NISP",
-"Banks"
-],
-[
 "CFIN",
 "CFIN",
 "Banks"
 ],
 [
-"ADMF",
-"ADMF",
+"NISP",
+"NISP",
+"Banks"
+],
+[
+"PNLF",
+"PNLF",
 "Banks"
 ],
 [
@@ -90,13 +85,13 @@
 "Banks"
 ],
 [
-"TUGU",
-"TUGU",
+"ADMF",
+"ADMF",
 "Banks"
 ],
 [
-"PNBN",
-"PNBN",
+"TUGU",
+"TUGU",
 "Banks"
 ],
 [
@@ -105,8 +100,8 @@
 "Banks"
 ],
 [
-"BBKP",
-"BBKP",
+"PNBN",
+"PNBN",
 "Banks"
 ],
 [
@@ -180,11 +175,6 @@
 "Consumer"
 ],
 [
-"JPFA",
-"Japfa Comfeed",
-"Consumer"
-],
-[
 "AMRT",
 "Sumber Alfaria",
 "Consumer"
@@ -192,6 +182,11 @@
 [
 "CPIN",
 "Charoen Pokphand",
+"Consumer"
+],
+[
+"JPFA",
+"Japfa Comfeed",
 "Consumer"
 ],
 [
@@ -230,6 +225,11 @@
 "Consumer"
 ],
 [
+"ULTJ",
+"Ultrajaya",
+"Consumer"
+],
+[
 "MYOR",
 "Mayora Indah",
 "Consumer"
@@ -237,11 +237,6 @@
 [
 "LSIP",
 "LSIP",
-"Consumer"
-],
-[
-"ULTJ",
-"Ultrajaya",
 "Consumer"
 ],
 [
@@ -270,13 +265,13 @@
 "Consumer"
 ],
 [
-"CLEO",
-"CLEO",
+"DSNG",
+"DSNG",
 "Consumer"
 ],
 [
-"DSNG",
-"DSNG",
+"CLEO",
+"CLEO",
 "Consumer"
 ],
 [
@@ -315,13 +310,13 @@
 "Energy"
 ],
 [
-"MEDC",
-"Medco Energi",
+"RAJA",
+"Rukun Raharja",
 "Energy"
 ],
 [
-"RAJA",
-"Rukun Raharja",
+"MEDC",
+"Medco Energi",
 "Energy"
 ],
 [
@@ -400,6 +395,11 @@
 "Energy"
 ],
 [
+"GEMS",
+"GEMS",
+"Energy"
+],
+[
 "KLBF",
 "Kalbe Farma",
 "Healthcare"
@@ -455,6 +455,11 @@
 "Industrials"
 ],
 [
+"FILM",
+"FILM",
+"Media"
+],
+[
 "MDIA",
 "MDIA",
 "Media"
@@ -465,18 +470,13 @@
 "Media"
 ],
 [
-"MSIN",
-"MSIN",
-"Media"
-],
-[
 "MNCN",
 "Media Nusantara Citra",
 "Media"
 ],
 [
-"FILM",
-"FILM",
+"MSIN",
+"MSIN",
 "Media"
 ],
 [
@@ -575,13 +575,13 @@
 "Property"
 ],
 [
-"DMAS",
-"DMAS",
+"BSDE",
+"Bumi Serpong Damai",
 "Property"
 ],
 [
-"BSDE",
-"Bumi Serpong Damai",
+"DMAS",
+"DMAS",
 "Property"
 ],
 [
@@ -590,13 +590,13 @@
 "Property"
 ],
 [
-"CBDK",
-"Bangun Kosambi Sukses",
+"BKSL",
+"BKSL",
 "Property"
 ],
 [
-"BKSL",
-"BKSL",
+"CBDK",
+"Bangun Kosambi Sukses",
 "Property"
 ],
 [
@@ -625,13 +625,13 @@
 "Retail"
 ],
 [
-"ACES",
-"Aspirasi Hidup Indonesia",
+"MAPI",
+"Mitra Adiperkasa",
 "Retail"
 ],
 [
-"MAPI",
-"Mitra Adiperkasa",
+"ACES",
+"Aspirasi Hidup Indonesia",
 "Retail"
 ],
 [
@@ -670,11 +670,6 @@
 "Tech"
 ],
 [
-"MLPT",
-"MLPT",
-"Tech"
-],
-[
 "TLKM",
 "Telkom Indonesia",
 "Telco"
@@ -697,6 +692,11 @@
 [
 "TOWR",
 "Sarana Menara",
+"Telco"
+],
+[
+"TBIG",
+"TBIG",
 "Telco"
 ],
 [
