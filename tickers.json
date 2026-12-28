@@ -40,13 +40,13 @@
 "Banks"
 ],
 [
-"ARTO",
-"Bank Jago",
+"BDMN",
+"BDMN",
 "Banks"
 ],
 [
-"BDMN",
-"BDMN",
+"ARTO",
+"Bank Jago",
 "Banks"
 ],
 [
@@ -80,18 +80,13 @@
 "Banks"
 ],
 [
-"BJTM",
-"BJTM",
-"Banks"
-],
-[
 "ADMF",
 "ADMF",
 "Banks"
 ],
 [
-"TUGU",
-"TUGU",
+"BJTM",
+"BJTM",
 "Banks"
 ],
 [
@@ -100,8 +95,18 @@
 "Banks"
 ],
 [
+"TUGU",
+"TUGU",
+"Banks"
+],
+[
 "PNBN",
 "PNBN",
+"Banks"
+],
+[
+"BBKP",
+"BBKP",
 "Banks"
 ],
 [
@@ -130,13 +135,13 @@
 "BasicMaterials"
 ],
 [
-"INTP",
-"Indocement",
+"MARK",
+"MARK",
 "BasicMaterials"
 ],
 [
-"MARK",
-"MARK",
+"INTP",
+"Indocement",
 "BasicMaterials"
 ],
 [
@@ -175,23 +180,23 @@
 "Consumer"
 ],
 [
-"AMRT",
-"Sumber Alfaria",
-"Consumer"
-],
-[
 "CPIN",
 "Charoen Pokphand",
 "Consumer"
 ],
 [
-"JPFA",
-"Japfa Comfeed",
+"AMRT",
+"Sumber Alfaria",
 "Consumer"
 ],
 [
 "UNVR",
 "Unilever Indonesia",
+"Consumer"
+],
+[
+"JPFA",
+"Japfa Comfeed",
 "Consumer"
 ],
 [
@@ -205,13 +210,13 @@
 "Consumer"
 ],
 [
-"AALI",
-"AALI",
+"TAPG",
+"TAPG",
 "Consumer"
 ],
 [
-"TAPG",
-"TAPG",
+"AALI",
+"AALI",
 "Consumer"
 ],
 [
@@ -225,6 +230,11 @@
 "Consumer"
 ],
 [
+"LSIP",
+"LSIP",
+"Consumer"
+],
+[
 "ULTJ",
 "Ultrajaya",
 "Consumer"
@@ -232,11 +242,6 @@
 [
 "MYOR",
 "Mayora Indah",
-"Consumer"
-],
-[
-"LSIP",
-"LSIP",
 "Consumer"
 ],
 [
@@ -275,11 +280,6 @@
 "Consumer"
 ],
 [
-"MLBI",
-"MLBI",
-"Consumer"
-],
-[
 "BUMI",
 "Bumi Resources",
 "Energy"
@@ -300,8 +300,8 @@
 "Energy"
 ],
 [
-"CUAN",
-"Petrindo Jaya Kreasi",
+"RAJA",
+"Rukun Raharja",
 "Energy"
 ],
 [
@@ -310,8 +310,8 @@
 "Energy"
 ],
 [
-"RAJA",
-"Rukun Raharja",
+"CUAN",
+"Petrindo Jaya Kreasi",
 "Energy"
 ],
 [
@@ -350,23 +350,23 @@
 "Energy"
 ],
 [
-"TOBA",
-"TOBA",
-"Energy"
-],
-[
 "DOID",
 "DOID",
 "Energy"
 ],
 [
-"BYAN",
-"BYAN",
+"TOBA",
+"TOBA",
 "Energy"
 ],
 [
 "PGEO",
 "Pertamina Geothermal",
+"Energy"
+],
+[
+"BYAN",
+"BYAN",
 "Energy"
 ],
 [
@@ -420,13 +420,13 @@
 "Healthcare"
 ],
 [
-"TSPC",
-"TSPC",
+"PYFA",
+"PYFA",
 "Healthcare"
 ],
 [
-"PYFA",
-"PYFA",
+"TSPC",
+"TSPC",
 "Healthcare"
 ],
 [
@@ -485,11 +485,6 @@
 "Media"
 ],
 [
-"VIVA",
-"VIVA",
-"Media"
-],
-[
 "BRMS",
 "Bumi Resources Minerals",
 "Metals"
@@ -520,13 +515,13 @@
 "Metals"
 ],
 [
-"ARCI",
-"ARCI",
+"PSAB",
+"J Resources",
 "Metals"
 ],
 [
-"PSAB",
-"J Resources",
+"ARCI",
+"ARCI",
 "Metals"
 ],
 [
